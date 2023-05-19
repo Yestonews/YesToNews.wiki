@@ -1,0 +1,1 @@
+[Why everyone is suddenly talking about buccal fat removal](https://www.yestonews.com/why-everyone-is-suddenly-talking-about-buccal-fat-removal/)
