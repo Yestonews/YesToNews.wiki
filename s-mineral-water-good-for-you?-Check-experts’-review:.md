@@ -1,1 +1,1 @@
-![Is mineral water good for you? Check experts’ review:](https://www.yestonews.com/is-mineral-water-good-for-you-check-experts-review/)
+[Is mineral water good for you? Check experts’ review:](https://www.yestonews.com/is-mineral-water-good-for-you-check-experts-review/)
