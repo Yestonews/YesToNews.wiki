@@ -1,0 +1,1 @@
+[How to Use Rosemary Oil to Strengthen and Grow Hair](https://www.yestonews.com/how-to-use-rosemary-oil-to-strengthen-and-grow-hair/)
